@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Livréo</title>
+  <link rel="icon" type="image/png" href="Livréo.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-#f5ede3">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold fs-3 d-flex align-items-center gap-3" href="#">
+
+        <i class="fa-solid fa-book" style="color: rgb(61, 58, 31);"></i>
+
+        Livréo
+
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav nav-links">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="review.html">Review</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+
+        <form class="d-flex search-box" onsubmit="event.preventDefault(); searchBooks();">
+          <input id="searchInput" class="form-control" type="search" placeholder="Search for books...">
+          <button type="button" class="btn search-btn" onclick="searchBooks()">Search</button>
+        </form>
+
+      </div>
+    </div>
+  </nav>
+
+  <h2 class="text-center">Arts</h2>
+
+  <div class="container mt-5">
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm rounded-4">
+          <img src="images/a1.png" class="card-img-top rounded-top-4" alt="Book">
+
+          <div class="card-body text-center">
+            <h5 class="card-title">The Story of Art</h5>
+            <h6>By E.H. Gombrich</h6>
+            <p class="card-text">
+
+              This book explores the history of art through different periods, from ancient cave paintings to modern
+              art, explaining famous artists, styles, and masterpieces in a simple and engaging way.
+            </p>
+
+            <button onclick="checkDownload('books/book1.pdf')" class="btn btn-dark rounded-pill px-4">
+              Download
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm rounded-4">
+          <img src="images/b2.png" class="card-img-top rounded-top-4" alt="Book">
+
+          <div class="card-body text-center">
+            <h5 class="card-title">Ways of Seeing</h5>
+            <h6>By John Berger</h6>
+            <p class="card-text">
+              This book changes the way we understand and look at art, exploring how paintings and images influence our
+              thoughts, culture, and everyday life.
+            </p>
+
+            <button onclick="checkDownload('books/book1.pdf')" class="btn btn-dark rounded-pill px-4">
+              Download
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card h-100 shadow-sm rounded-4">
+          <img src="images/b9.png" class="card-img-top rounded-top-4" alt="Book">
+
+          <div class="card-body text-center">
+            <h5 class="card-title">The Art Book</h5>
+            <h6>By Phaidon Press</h6>
+            <p class="card-text">
+              This book introduces famous painters and sculptors from different art periods, featuring artworks,
+              artistic styles, and simple explanations about artists and their creations.
+            </p>
+
+            <button onclick="checkDownload('books/book1.pdf')" class="btn btn-dark rounded-pill px-4">
+              Download
+            </button>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+  <footer class="mini-footer">
+    <div class="container">
+      <hr class="footer-line">
+      <div class="text-center py-3">
+        <p class="copyright-text mb-0">© 2026 Livréo Online Library. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
